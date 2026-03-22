@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Fase 1 — Setores da Economia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>FASE 1 — SETORES DA ECONOMIA</h2>
+
+<p>Clique nos pontos e resolva os desafios</p>
+
+<div id="status">
+Acertos: <span id="contador">0</span>/10
+</div>
+
+<div id="barraContainer">
+<div id="barra"></div>
+</div>
+
+<div class="mapa">
+
+<img src="fase1_setores.png">
+
+<div class="ponto" style="top:60%; left:15%;" onclick="abrirPergunta(0)">?</div>
+<div class="ponto" style="top:75%; left:25%;" onclick="abrirPergunta(1)">?</div>
+<div class="ponto" style="top:50%; left:25%;" onclick="abrirPergunta(2)">?</div>
+
+<div class="ponto" style="top:45%; left:50%;" onclick="abrirPergunta(3)">?</div>
+<div class="ponto" style="top:60%; left:55%;" onclick="abrirPergunta(4)">?</div>
+<div class="ponto" style="top:35%; left:60%;" onclick="abrirPergunta(5)">?</div>
+
+<div class="ponto" style="top:50%; left:80%;" onclick="abrirPergunta(6)">?</div>
+<div class="ponto" style="top:65%; left:75%;" onclick="abrirPergunta(7)">?</div>
+<div class="ponto" style="top:35%; left:85%;" onclick="abrirPergunta(8)">?</div>
+<div class="ponto" style="top:60%; left:65%;" onclick="abrirPergunta(9)">?</div>
+
+</div>
+
+<div id="popup" class="hidden">
+<h3 id="pergunta"></h3>
+<div id="opcoes"></div>
+</div>
+
+<button id="finalizar" disabled>🚀 Finalizar fase</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Fase 4 — Terciário</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>FASE 4 — SETOR TERCIÁRIO</h1>
+
+<div class="imagem-container">
+<img src="img/fase4_terciario.png">
+</div>
+
+<h2>Classifique:</h2>
+
+<div id="jogo"></div>
+
+<div id="status">
+Acertos: <span id="acertos">0</span>/10
+</div>
+
+<hr>
+
+<h2>FORCA (5 PALAVRAS)</h2>
+
+<p id="dica"></p>
+
+<div id="palavra"></div>
+
+<input id="letra" maxlength="1">
+<button onclick="chutar()">Chutar</button>
+
+<p>Letras erradas: <span id="erradas"></span></p>
+<p>Tentativas totais: <span id="tentativas">0</span></p>
+
+<button id="proximaForca" style="display:none;">➡ Próxima palavra</button>
+
+<p id="resultado"></p>
+
+<button id="finalizar" disabled>🚀 Finalizar fase</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

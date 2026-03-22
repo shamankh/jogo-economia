@@ -1,0 +1,41 @@
+body{
+font-family:Arial;
+text-align:center;
+background:#eef3f7;
+}
+
+.imagem-container img{
+width:800px;
+border-radius:10px;
+margin:20px;
+}
+
+#jogo{
+display:grid;
+grid-template-columns: repeat(2, 200px);
+gap:15px;
+justify-content:center;
+}
+
+/* CLASSIFICAÇÃO */
+.item{
+background:#3498db;
+color:white;
+padding:10px;
+border-radius:10px;
+}
+
+.item.acertou{
+background:#2ecc71;
+}
+
+.item.bloqueado{
+pointer-events:none;
+opacity:0.7;
+}
+
+button{
+margin:5px;
+padding:8px;
+cursor:pointer;
+}

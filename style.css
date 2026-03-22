@@ -1,0 +1,83 @@
+body{
+font-family:Arial;
+text-align:center;
+background:#eef3f7;
+margin:0;
+}
+
+/* CAPA */
+.imagem-capa{
+width:100%;
+height:auto;
+display:block;
+}
+
+/* MENU IMAGEM */
+.topo{
+width:100%;
+height:auto;
+display:block;
+}
+
+/* ENTRADA */
+.entrada{
+position:absolute;
+bottom:100px;
+left:50%;
+transform:translateX(-50%);
+background:rgba(0,0,0,0.7);
+padding:20px;
+border-radius:10px;
+color:white;
+}
+
+.entrada input{
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:none;
+}
+
+/* MENU */
+.menu{
+display:flex;
+flex-direction:column;
+gap:12px;
+width:300px;
+margin:20px auto;
+}
+
+button{
+padding:12px;
+border:none;
+border-radius:10px;
+background:#3498db;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button.liberado{
+background:#2ecc71;
+}
+
+button.bloqueado{
+background:#bdc3c7;
+cursor:not-allowed;
+}
+
+/* BARRA */
+#barraContainer{
+width:80%;
+height:20px;
+background:#ccc;
+margin:20px auto;
+border-radius:10px;
+overflow:hidden;
+}
+
+#barra{
+height:100%;
+width:0%;
+background:#27ae60;
+}
